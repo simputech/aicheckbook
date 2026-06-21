@@ -1,0 +1,30 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Next.js
+.next/
+out/
+
+# Env files (secrets)
+.env
+.env.local
+.env.*.local
+
+# Vercel
+.vercel
+
+# OS
+.DS_Store
+
+# Debug
+npm-debug.log*
+
+# Capacitor generated
+ios/
+android/
+
+# TypeScript
+*.tsbuildinfo
+next-env.d.ts

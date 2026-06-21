@@ -1,0 +1,15 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(python3 -c \"import json,sys; d=json.load\\(sys.stdin\\); print\\(list\\(d['dependencies'].keys\\(\\)\\)\\)\")",
+      "Bash(supabase init *)",
+      "Bash(npx supabase *)",
+      "Bash(brew install *)",
+      "Bash(npm run *)",
+      "Bash(npm test *)",
+      "Bash(mkdir -p /Users/derekconicello/.claude/projects/-Users-derekconicello-LocalProjects-aicheckbook/memory)",
+      "Bash(stripe --version)"
+    ]
+  }
+}
